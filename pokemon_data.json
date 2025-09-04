@@ -1,0 +1,577 @@
+{
+  "Amoonguss": {
+    "abilities": [
+      "effect-spore",
+      "regenerator"
+    ],
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Gyarados": {
+    "abilities": [
+      "intimidate",
+      "moxie"
+    ],
+    "types": [
+      "water",
+      "flying"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Snorlax": {
+    "abilities": [
+      "immunity",
+      "thick-fat",
+      "gluttony"
+    ],
+    "types": [
+      "normal"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Volcarona": {
+    "abilities": [
+      "flame-body",
+      "swarm"
+    ],
+    "types": [
+      "bug",
+      "fire"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Wooper": {
+    "abilities": [
+      "damp",
+      "water-absorb",
+      "unaware"
+    ],
+    "types": [
+      "water",
+      "ground"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Greninja": {
+    "abilities": [
+      "torrent",
+      "protean"
+    ],
+    "types": [
+      "water",
+      "dark"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Phanpy": {
+    "abilities": [
+      "pickup",
+      "sand-veil"
+    ],
+    "types": [
+      "ground"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Charizard": {
+    "abilities": [
+      "blaze",
+      "solar-power"
+    ],
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Sceptile": {
+    "abilities": [
+      "overgrow",
+      "unburden"
+    ],
+    "types": [
+      "grass"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Aegislash-shield": {
+    "abilities": [
+      "stance-change"
+    ],
+    "types": [
+      "steel",
+      "ghost"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Blaziken": {
+    "abilities": [
+      "blaze",
+      "speed-boost"
+    ],
+    "types": [
+      "fire",
+      "fighting"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Mudkip": {
+    "abilities": [
+      "torrent",
+      "damp"
+    ],
+    "types": [
+      "water"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Rowlet": {
+    "abilities": [
+      "overgrow",
+      "long-reach"
+    ],
+    "types": [
+      "grass",
+      "flying"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Shedinja": {
+    "abilities": [
+      "wonder-guard"
+    ],
+    "types": [
+      "bug",
+      "ghost"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Wynaut": {
+    "abilities": [
+      "shadow-tag",
+      "telepathy"
+    ],
+    "types": [
+      "psychic"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Incineroar": {
+    "abilities": [
+      "blaze",
+      "intimidate"
+    ],
+    "types": [
+      "fire",
+      "dark"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Spheal": {
+    "abilities": [
+      "thick-fat",
+      "ice-body",
+      "oblivious"
+    ],
+    "types": [
+      "ice",
+      "water"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Buzzwole": {
+    "abilities": [
+      "beast-boost"
+    ],
+    "types": [
+      "bug",
+      "fighting"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Salamence": {
+    "abilities": [
+      "intimidate",
+      "moxie"
+    ],
+    "types": [
+      "dragon",
+      "flying"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Mimikyu-disguised": {
+    "abilities": [
+      "disguise"
+    ],
+    "types": [
+      "ghost",
+      "fairy"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Metagross": {
+    "abilities": [
+      "clear-body",
+      "light-metal"
+    ],
+    "types": [
+      "steel",
+      "psychic"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Rayquaza": {
+    "abilities": [
+      "air-lock"
+    ],
+    "types": [
+      "dragon",
+      "flying"
+    ],
+    "is_legendary": true,
+    "is_mythical": false
+  },
+  "Falinks": {
+    "abilities": [
+      "battle-armor",
+      "defiant"
+    ],
+    "types": [
+      "fighting"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Infernape": {
+    "abilities": [
+      "blaze",
+      "iron-fist"
+    ],
+    "types": [
+      "fire",
+      "fighting"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Piplup": {
+    "abilities": [
+      "torrent",
+      "competitive"
+    ],
+    "types": [
+      "water"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Dragapult": {
+    "abilities": [
+      "clear-body",
+      "infiltrator",
+      "cursed-body"
+    ],
+    "types": [
+      "dragon",
+      "ghost"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Darkrai": {
+    "abilities": [
+      "bad-dreams"
+    ],
+    "types": [
+      "dark"
+    ],
+    "is_legendary": false,
+    "is_mythical": true
+  },
+  "Gholdengo": {
+    "abilities": [
+      "good-as-gold"
+    ],
+    "types": [
+      "steel",
+      "ghost"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Oshawott": {
+    "abilities": [
+      "torrent",
+      "shell-armor"
+    ],
+    "types": [
+      "water"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Walking-wake": {
+    "abilities": [
+      "protosynthesis"
+    ],
+    "types": [
+      "water",
+      "dragon"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Milotic": {
+    "abilities": [
+      "marvel-scale",
+      "competitive",
+      "cute-charm"
+    ],
+    "types": [
+      "water"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Bulbasaur": {
+    "abilities": [
+      "overgrow",
+      "chlorophyll"
+    ],
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Gengar": {
+    "abilities": [
+      "cursed-body"
+    ],
+    "types": [
+      "ghost",
+      "poison"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Umbreon": {
+    "abilities": [
+      "synchronize",
+      "inner-focus"
+    ],
+    "types": [
+      "dark"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Garchomp": {
+    "abilities": [
+      "sand-veil",
+      "rough-skin"
+    ],
+    "types": [
+      "dragon",
+      "ground"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Chandelure": {
+    "abilities": [
+      "flash-fire",
+      "flame-body",
+      "infiltrator"
+    ],
+    "types": [
+      "ghost",
+      "fire"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Lucario": {
+    "abilities": [
+      "steadfast",
+      "inner-focus",
+      "justified"
+    ],
+    "types": [
+      "fighting",
+      "steel"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Flygon": {
+    "abilities": [
+      "levitate"
+    ],
+    "types": [
+      "ground",
+      "dragon"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Scizor": {
+    "abilities": [
+      "swarm",
+      "technician",
+      "light-metal"
+    ],
+    "types": [
+      "bug",
+      "steel"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Squirtle": {
+    "abilities": [
+      "torrent",
+      "rain-dish"
+    ],
+    "types": [
+      "water"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Dragonite": {
+    "abilities": [
+      "inner-focus",
+      "multiscale"
+    ],
+    "types": [
+      "dragon",
+      "flying"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Luxray": {
+    "abilities": [
+      "rivalry",
+      "intimidate",
+      "guts"
+    ],
+    "types": [
+      "electric"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Lugia": {
+    "abilities": [
+      "pressure",
+      "multiscale"
+    ],
+    "types": [
+      "psychic",
+      "flying"
+    ],
+    "is_legendary": true,
+    "is_mythical": false
+  },
+  "Noivern": {
+    "abilities": [
+      "frisk",
+      "infiltrator",
+      "telepathy"
+    ],
+    "types": [
+      "flying",
+      "dragon"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Ceruledge": {
+    "abilities": [
+      "flash-fire",
+      "weak-armor"
+    ],
+    "types": [
+      "fire",
+      "ghost"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Haxorus": {
+    "abilities": [
+      "rivalry",
+      "mold-breaker",
+      "unnerve"
+    ],
+    "types": [
+      "dragon"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Psyduck": {
+    "abilities": [
+      "damp",
+      "cloud-nine",
+      "swift-swim"
+    ],
+    "types": [
+      "water"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Annihilape": {
+    "abilities": [
+      "vital-spirit",
+      "inner-focus",
+      "defiant"
+    ],
+    "types": [
+      "fighting",
+      "ghost"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  },
+  "Magikarp": {
+    "abilities": [
+      "swift-swim",
+      "rattled"
+    ],
+    "types": [
+      "water"
+    ],
+    "is_legendary": false,
+    "is_mythical": false
+  }
+}
